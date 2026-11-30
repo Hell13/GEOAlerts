@@ -4,8 +4,22 @@
     <title>travel.state.gov: Travel Advisories</title>
     <link>https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html</link>
     <description>As a first step in planning any trip abroad, check the Travel Advisories for your intended destination.</description>
-    <pubDate>Mon, 30 Nov 2026 03:58:02 GMT</pubDate>
-    <dc:date>2026-11-30T03:58:02Z</dc:date>
+    <pubDate>Mon, 30 Nov 2026 15:12:02 GMT</pubDate>
+    <dc:date>2026-11-30T15:12:02Z</dc:date>
+    <item>
+      <title>Japan - Level 1: Exercise Normal Precautions</title>
+      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html</link>
+      <pubDate>Mon, 30 Nov 2026</pubDate>
+      <description><![CDATA[Exercise normal precaution<p>in <b>Japan.</b></p>
+<p>Japan is generally a safe destination for travelers.</p>
+<p>Japan regularly experiences earthquakes and tsunamis. Review our information on <u><a href='https://travel.state.gov/en/international-travel/travel-advisories/japan.html#weather' title='Weather and Natural Disasters'>Weather and Natural Disasters</a></u> in Japan.</p>
+<p>Review our <u><a title='Travel guidance for Japan' href='https://travel.state.gov/en/international-travel/travel-advisories/japan.html#requirements'>Travel Guidance for Japan</a></u> to learn how to prepare for a safe trip.</p>]]></description>
+      <category domain="Threat-Level">Level 1: Exercise Normal Precautions</category>
+      <category domain="Country-Tag">JA</category>
+      <category domain="Keyword">advisory</category>
+      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html</guid>
+      <dc:identifier>JA,advisory</dc:identifier>
+    </item>
     <item>
       <title>Afghanistan - Level 4: Do Not Travel</title>
       <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html</link>
@@ -5390,18 +5404,6 @@ The Gambia’s health infrastructure is inadequate. Health services, hygiene, an
       <category domain="Keyword">advisory</category>
       <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vut.html</guid>
       <dc:identifier>NH,advisory</dc:identifier>
-    </item>
-    <item>
-      <title>Japan - Level 1: Exercise Normal Precautions</title>
-      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html</link>
-      <pubDate>Thu, 15 May 2025</pubDate>
-      <description><![CDATA[Exercise normal precaution<p>in <b>Japan.</b></p>
-<p>U.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe.</p>]]></description>
-      <category domain="Threat-Level">Level 1: Exercise Normal Precautions</category>
-      <category domain="Country-Tag">JA</category>
-      <category domain="Keyword">advisory</category>
-      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html</guid>
-      <dc:identifier>JA,advisory</dc:identifier>
     </item>
     <item>
       <title>Germany - Level 2: Exercise Increased Caution</title>

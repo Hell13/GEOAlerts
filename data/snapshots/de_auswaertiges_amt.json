@@ -193,18 +193,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "226240": {
-      "lastModified": 1791884045,
-      "effective": 1787578200,
-      "title": "Eswatini: Reise- und Sicherheitshinweise",
-      "countryCode": "SZ",
-      "iso3CountryCode": "SWZ",
-      "countryName": "Eswatini",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "226552": {
       "lastModified": 1791883143,
       "effective": 1776850200,
@@ -2305,54 +2293,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "201092": {
-      "lastModified": 1795685536,
-      "effective": 1795685400,
-      "title": "Brasilien: Reise- und Sicherheitshinweise",
-      "countryCode": "BR",
-      "iso3CountryCode": "BRA",
-      "countryName": "Brasilien",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "223616": {
-      "lastModified": 1795683520,
-      "effective": 1795683600,
-      "title": "Malaysia: Reise- und Sicherheitshinweise",
-      "countryCode": "MY",
-      "iso3CountryCode": "MYS",
-      "countryName": "Malaysia",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "208662": {
-      "lastModified": 1795691167,
-      "effective": 1795690800,
-      "title": "Tansania: Reise- und Sicherheitshinweise",
-      "countryCode": "TZ",
-      "iso3CountryCode": "TZA",
-      "countryName": "Tansania",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "216132": {
-      "lastModified": 1795772350,
-      "effective": 1793782800,
-      "title": "Republik Korea (Südkorea): Reise- und Sicherheitshinweise",
-      "countryCode": "KR",
-      "iso3CountryCode": "KOR",
-      "countryName": "Republik Korea (Südkorea)",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "204874": {
       "lastModified": 1795771452,
       "effective": 1795770900,
@@ -2401,6 +2341,66 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "201092": {
+      "lastModified": 1795685536,
+      "effective": 1795685400,
+      "title": "Brasilien: Reise- und Sicherheitshinweise",
+      "countryCode": "BR",
+      "iso3CountryCode": "BRA",
+      "countryName": "Brasilien",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "223616": {
+      "lastModified": 1795683520,
+      "effective": 1795683600,
+      "title": "Malaysia: Reise- und Sicherheitshinweise",
+      "countryCode": "MY",
+      "iso3CountryCode": "MYS",
+      "countryName": "Malaysia",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "208662": {
+      "lastModified": 1795691167,
+      "effective": 1795690800,
+      "title": "Tansania: Reise- und Sicherheitshinweise",
+      "countryCode": "TZ",
+      "iso3CountryCode": "TZA",
+      "countryName": "Tansania",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "226240": {
+      "lastModified": 1796032050,
+      "effective": 1796049000,
+      "title": "Eswatini: Reise- und Sicherheitshinweise",
+      "countryCode": "SZ",
+      "iso3CountryCode": "SWZ",
+      "countryName": "Eswatini",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "216132": {
+      "lastModified": 1796032672,
+      "effective": 1796031900,
+      "title": "Republik Korea (Südkorea): Reise- und Sicherheitshinweise",
+      "countryCode": "KR",
+      "iso3CountryCode": "KOR",
+      "countryName": "Republik Korea (Südkorea)",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2418,7 +2418,6 @@
       "200872",
       "224964",
       "2753126",
-      "226240",
       "226552",
       "220316",
       "205048",
@@ -2594,14 +2593,15 @@
       "208606",
       "201382",
       "211834",
-      "201092",
-      "223616",
-      "208662",
-      "216132",
       "204874",
       "202738",
       "204130",
-      "204112"
+      "204112",
+      "201092",
+      "223616",
+      "208662",
+      "226240",
+      "216132"
     ]
   }
 }
