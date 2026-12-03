@@ -4,56 +4,23 @@
     <title>travel.state.gov: Travel Advisories</title>
     <link>https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html</link>
     <description>As a first step in planning any trip abroad, check the Travel Advisories for your intended destination.</description>
-    <pubDate>Wed, 02 Dec 2026 02:02:02 GMT</pubDate>
-    <dc:date>2026-12-02T02:02:02Z</dc:date>
+    <pubDate>Thu, 03 Dec 2026 00:54:01 GMT</pubDate>
+    <dc:date>2026-12-03T00:54:01Z</dc:date>
     <item>
-      <title>Zimbabwe - Level 2: Exercise Increased Caution</title>
-      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html</link>
-      <pubDate>Tue, 01 Dec 2026</pubDate>
-      <description><![CDATA[Exercise increased caution<p>in <b>Zimbabwe </b>due to <b>crime</b>, <b>unrest</b>, <b>health</b>, and <b>landmines</b>.</p>
-<h5><b>Crime</b></h5>
-<p>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</p>
+      <title>Antigua and Barbuda - Level 1: Exercise Normal Precautions</title>
+      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html</link>
+      <pubDate>Wed, 02 Dec 2026</pubDate>
+      <description><![CDATA[Exercise normal precaution<p>in <b>Antigua and Barbuda.</b></p>
+<p>Antigua and Barbuda is generally a safe destination for American travelers.</p>
 <ul>
-<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>
-<li>Violent crime also occurs but is rare. It includes assault, carjacking, and home invasion.</li>
-<li>Criminals often target foreigners and residents suspected of having large sums of cash.</li>
-</ul>
-<p>U.S. government employees working in Zimbabwe cannot go to downtown Harare or nearby crowded neighborhoods after dark. This rule is in place because of the risk of crime in those areas.</p>
-<h5><b>Unrest</b></h5>
-<p>Demonstrations can take place in response to political events, such as elections.</p>
-<ul>
-<li>The government often restricts large gatherings, which can quickly escalate to violence.</li>
-<li>Foreigners, journalists, and non-governmental organizations may face extra scrutiny in Zimbabwe.</li>
-</ul>
-<h5><b>Health</b></h5>
-<p>Medical services for routine and emergency procedures are limited. Review the <a title='Zimbabwe Health Section' href='https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html#health'>Health section</a> of the <a title='Travel guidance for Zimbabwe' href='https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html#requirements'>Travel Guidance</a> on this page for more information.</p>
-<h5><b>Unexploded ordnances</b></h5>
-<p>Landmines and unexploded ordnance (UXO) remain in parts of Zimbabwe, mainly along the eastern and northeastern borders with Mozambique. Areas of greatest risk include Mashonaland Central Province, especially near Mount Darwin, Mukumbura, and Rushinga, and rural areas near Mutare in Manicaland Province. Minefields are often unmarked and difficult to recognize.&nbsp;</p>]]></description>
-      <category domain="Threat-Level">Level 2: Exercise Increased Caution</category>
-      <category domain="Country-Tag">ZI</category>
+<li>Antigua and Barbuda regularly experiences hurricanes. Review our information on <a href='/en/international-travel/travel-advisories/antigua-and-barbuda.html#weather'>Weather and Natural Disasters</a> in Antigua and Barbuda.</li>
+<li>Review our <a href='/en/international-travel/travel-advisories/antigua-and-barbuda.html#requirements'>Travel Guidance</a> for Antigua and Barbuda to learn how to prepare for a safe trip.</li>
+</ul>]]></description>
+      <category domain="Threat-Level">Level 1: Exercise Normal Precautions</category>
+      <category domain="Country-Tag">AC</category>
       <category domain="Keyword">advisory</category>
-      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html</guid>
-      <dc:identifier>ZI,advisory</dc:identifier>
-    </item>
-    <item>
-      <title>Djibouti - Level 2: Exercise Increased Caution</title>
-      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html</link>
-      <pubDate>Tue, 01 Dec 2026</pubDate>
-      <description><![CDATA[Exercise increased caution<p>in <b>Djibouti </b>due to <b>terrorism </b>and <b>armed conflict</b>. Some areas have increased risk. Read the entire Travel Advisory.</p>
-<h5><b>Unrest</b></h5>
-<p>Increased regional tensions have required U.S. government employees working in Djibouti to take shelter on short notice. </p>
-<ul>
-<li>The security situation may worsen without warning.</li>
-</ul>
-<h5><b>Terrorism</b></h5>
-<p>There is risk of terrorist violence, including terrorist attacks and other activity in Djibouti.  Visit the U.S. Department of State’s <a href='https://www.state.gov/country-reports-on-terrorism/' target='_blank' title='country reports on terrorism'>country reports on terrorism</a> to learn more.</p>
-<p>Review our <u><a title='Travel guidance for Djibouti' href='https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html#requirements'>Travel Guidance for Djibouti</a></u> to learn how to prepare for a safe trip.</p>
-<p><b>Reconsider travel</b> to a<span style=''>reas within <b>10 miles of the Eritrean border</b> in the <b>Tadjoura </b>and <b>Obock regions</b> due to <b>Djiboutian government travel restrictions.</b></span></p>]]></description>
-      <category domain="Threat-Level">Level 2: Exercise Increased Caution</category>
-      <category domain="Country-Tag">DJ</category>
-      <category domain="Keyword">advisory</category>
-      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html</guid>
-      <dc:identifier>DJ,advisory</dc:identifier>
+      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html</guid>
+      <dc:identifier>AC,advisory</dc:identifier>
     </item>
     <item>
       <title>Guatemala - Level 3: Reconsider Travel</title>
@@ -122,7 +89,7 @@
 <p>Terrorist violence, including attacks on citizens and other violent gang activity, happens frequently in Haiti.</p>
 <ul>
 <li>Some Haitian gangs are designated by the U.S. Department of State as foreign terrorist organizations.</li>
-<li>Visit the U.S. Department of State’s <a href='https://www.state.gov/country-reports-on-terrorism/' target='_blank'>country reports on terrorism</a> to learn more.&nbsp;</li>
+<li>Visit the U.S. Department of State’s <a href='https://www.state.gov/country-reports-on-terrorism/' target='_blank' title='country reports on terrorism'>country reports on terrorism</a> to learn more.&nbsp;</li>
 </ul>
 <h5><b>Unrest</b></h5>
 <p>Protests, demonstrations, and roadblocks are common and unpredictable. Protesters and demonstrators sometimes damage or destroy infrastructure and can become violent.</p>
@@ -137,8 +104,8 @@
 <li>The U.S. embassy cannot authorize or pay for medical treatment.</li>
 <li>Most medical providers speak little or no English.</li>
 </ul>
-<h5>Natural Disasters</h5>
-<p>Haiti regularly experiences hurricanes and earthquakes.&nbsp; Review our information on <a href='https://travel.state.gov/en/international-travel/travel-advisories/haiti.html#weather'>Weather and Natural Disasters</a> in Haiti.</p>]]></description>
+<h5><b>Natural Disasters</b></h5>
+<p>Haiti regularly experiences hurricanes and earthquakes.&nbsp; Review our information on <a href='https://travel.state.gov/en/international-travel/travel-advisories/haiti.html#weather' title='Weather and Natural Disasters'>Weather and Natural Disasters</a> in Haiti.</p>]]></description>
       <category domain="Threat-Level">Level 4: Do Not Travel</category>
       <category domain="Country-Tag">HA</category>
       <category domain="Keyword">advisory</category>
@@ -158,6 +125,55 @@
       <category domain="Keyword">advisory</category>
       <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html</guid>
       <dc:identifier>BD,advisory</dc:identifier>
+    </item>
+    <item>
+      <title>Zimbabwe - Level 2: Exercise Increased Caution</title>
+      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html</link>
+      <pubDate>Tue, 01 Dec 2026</pubDate>
+      <description><![CDATA[Exercise increased caution<p>in <b>Zimbabwe </b>due to <b>crime</b>, <b>unrest</b>, <b>health</b>, and <b>landmines</b>.</p>
+<h5><b>Crime</b></h5>
+<p>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</p>
+<ul>
+<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>
+<li>Violent crime also occurs but is rare. It includes assault, carjacking, and home invasion.</li>
+<li>Criminals often target foreigners and residents suspected of having large sums of cash.</li>
+</ul>
+<p>U.S. government employees working in Zimbabwe cannot go to downtown Harare or nearby crowded neighborhoods after dark. This rule is in place because of the risk of crime in those areas.</p>
+<h5><b>Unrest</b></h5>
+<p>Demonstrations can take place in response to political events, such as elections.</p>
+<ul>
+<li>The government often restricts large gatherings, which can quickly escalate to violence.</li>
+<li>Foreigners, journalists, and non-governmental organizations may face extra scrutiny in Zimbabwe.</li>
+</ul>
+<h5><b>Health</b></h5>
+<p>Medical services for routine and emergency procedures are limited. Review the <a title='Zimbabwe Health Section' href='https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html#health'>Health section</a> of the <a title='Travel guidance for Zimbabwe' href='https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html#requirements'>Travel Guidance</a> on this page for more information.</p>
+<h5><b>Unexploded ordnances</b></h5>
+<p>Landmines and unexploded ordnance (UXO) remain in parts of Zimbabwe, mainly along the eastern and northeastern borders with Mozambique. Areas of greatest risk include Mashonaland Central Province, especially near Mount Darwin, Mukumbura, and Rushinga, and rural areas near Mutare in Manicaland Province. Minefields are often unmarked and difficult to recognize.&nbsp;</p>]]></description>
+      <category domain="Threat-Level">Level 2: Exercise Increased Caution</category>
+      <category domain="Country-Tag">ZI</category>
+      <category domain="Keyword">advisory</category>
+      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html</guid>
+      <dc:identifier>ZI,advisory</dc:identifier>
+    </item>
+    <item>
+      <title>Djibouti - Level 2: Exercise Increased Caution</title>
+      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html</link>
+      <pubDate>Tue, 01 Dec 2026</pubDate>
+      <description><![CDATA[Exercise increased caution<p>in <b>Djibouti </b>due to <b>terrorism </b>and <b>armed conflict</b>. Some areas have increased risk. Read the entire Travel Advisory.</p>
+<h5><b>Unrest</b></h5>
+<p>Increased regional tensions have required U.S. government employees working in Djibouti to take shelter on short notice. </p>
+<ul>
+<li>The security situation may worsen without warning.</li>
+</ul>
+<h5><b>Terrorism</b></h5>
+<p>There is risk of terrorist violence, including terrorist attacks and other activity in Djibouti.  Visit the U.S. Department of State’s <a href='https://www.state.gov/country-reports-on-terrorism/' target='_blank' title='country reports on terrorism'>country reports on terrorism</a> to learn more.</p>
+<p>Review our <u><a title='Travel guidance for Djibouti' href='https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html#requirements'>Travel Guidance for Djibouti</a></u> to learn how to prepare for a safe trip.</p>
+<p><b>Reconsider travel</b> to a<span style=''>reas within <b>10 miles of the Eritrean border</b> in the <b>Tadjoura </b>and <b>Obock regions</b> due to <b>Djiboutian government travel restrictions.</b></span></p>]]></description>
+      <category domain="Threat-Level">Level 2: Exercise Increased Caution</category>
+      <category domain="Country-Tag">DJ</category>
+      <category domain="Keyword">advisory</category>
+      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html</guid>
+      <dc:identifier>DJ,advisory</dc:identifier>
     </item>
     <item>
       <title>Eritrea - Level 2: Exercise Increased Caution</title>
@@ -209,7 +225,7 @@
       <description><![CDATA[Do not travel<p>due to <b>crime</b>,<b> wrongful detention</b>, <b>health</b>, <b>kidnapping</b>, <b>natural disasters</b>, <b>terrorism</b>, and <b>unrest</b>. </p>
 <p>Do not travel to Afghanistan for any reason.</p>
 <ul>
-<li>We urge American citizens in Afghanistan to leave immediately. The U.S. Embassy in Kabul suspended operations in 2021. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Afghanistan.</li>
+<li>We urge U.S. citizens in Afghanistan to leave immediately. The U.S. Embassy in Kabul suspended operations in 2021. The U.S. government cannot provide routine or emergency consular services to U.S. citizens in Afghanistan.</li>
 <li>The United States does not have diplomatic relations with the Taliban.</li>
 <li>The Taliban actively surveil and monitor travelers and resident foreign nationals, including dual nationals.</li>
 <li>U.S.-Afghan dual nationals and U.S. citizens linked to NGOs and the media face higher risks of surveillance.&nbsp;</li>
@@ -3746,22 +3762,6 @@ Medical services for routine and emergency procedures are limited. Health facili
       <category domain="Keyword">advisory</category>
       <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dma.html</guid>
       <dc:identifier>DO,advisory</dc:identifier>
-    </item>
-    <item>
-      <title>Antigua and Barbuda - Level 1: Exercise Normal Precautions</title>
-      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html</link>
-      <pubDate>Wed, 20 May 2026</pubDate>
-      <description><![CDATA[Exercise normal precaution<p>in <b>Antigua and Barbuda.</b></p>
-<p>Antigua and Barbuda is generally a safe destination for travelers.</p>
-<ul>
-<li>Antigua and Barbuda regularly experiences hurricanes. Review our information on <a href='/en/international-travel/travel-advisories/antigua-and-barbuda.html#weather'>Weather and Natural Disaster</a>s in Antigua and Barbuda.</li>
-<li>Review our <a href='/en/international-travel/travel-advisories/antigua-and-barbuda.html#requirements'>Travel Guidance</a> for Antigua and Barbuda to learn how to prepare for a safe trip.</li>
-</ul>]]></description>
-      <category domain="Threat-Level">Level 1: Exercise Normal Precautions</category>
-      <category domain="Country-Tag">AC</category>
-      <category domain="Keyword">advisory</category>
-      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html</guid>
-      <dc:identifier>AC,advisory</dc:identifier>
     </item>
     <item>
       <title>Croatia - Level 1: Exercise Normal Precautions</title>
