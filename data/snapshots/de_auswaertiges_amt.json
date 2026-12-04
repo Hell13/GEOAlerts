@@ -1273,18 +1273,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "209524": {
-      "lastModified": 1793703223,
-      "effective": 1793703600,
-      "title": "Frankreich: Reise- und Sicherheitshinweise",
-      "countryCode": "FR",
-      "iso3CountryCode": "FRA",
-      "countryName": "Frankreich",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "211084": {
       "lastModified": 1791881707,
       "effective": 1789128000,
@@ -1580,30 +1568,6 @@
       "countryCode": "IN",
       "iso3CountryCode": "IND",
       "countryName": "Indien",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "222614": {
-      "lastModified": 1793890902,
-      "effective": 1793103300,
-      "title": "Burundi: Reise- und Sicherheitshinweise",
-      "countryCode": "BI",
-      "iso3CountryCode": "BDI",
-      "countryName": "Burundi",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "201516": {
-      "lastModified": 1791884697,
-      "effective": 1791811800,
-      "title": "Kolumbien: Reise- und Sicherheitshinweise",
-      "countryCode": "CO",
-      "iso3CountryCode": "COL",
-      "countryName": "Kolumbien",
       "warning": false,
       "partialWarning": true,
       "situationWarning": false,
@@ -2293,18 +2257,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "221078": {
-      "lastModified": 1796291154,
-      "effective": 1796291100,
-      "title": "Honduras: Reise- und Sicherheitshinweise",
-      "countryCode": "HN",
-      "iso3CountryCode": "HND",
-      "countryName": "Honduras",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "211938": {
       "lastModified": 1796293023,
       "effective": 1796209200,
@@ -2389,13 +2341,61 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "222614": {
+      "lastModified": 1796394690,
+      "effective": 1796395500,
+      "title": "Burundi: Reise- und Sicherheitshinweise",
+      "countryCode": "BI",
+      "iso3CountryCode": "BDI",
+      "countryName": "Burundi",
+      "warning": false,
+      "partialWarning": true,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "212396": {
-      "lastModified": 1796362761,
+      "lastModified": 1796397922,
       "effective": 1796362800,
       "title": "Indonesien: Reise- und Sicherheitshinweise",
       "countryCode": "ID",
       "iso3CountryCode": "IDN",
       "countryName": "Indonesien",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "201516": {
+      "lastModified": 1796397102,
+      "effective": 1796397300,
+      "title": "Kolumbien: Reise- und Sicherheitshinweise",
+      "countryCode": "CO",
+      "iso3CountryCode": "COL",
+      "countryName": "Kolumbien",
+      "warning": false,
+      "partialWarning": true,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "209524": {
+      "lastModified": 1796393040,
+      "effective": 1796392800,
+      "title": "Frankreich: Reise- und Sicherheitshinweise",
+      "countryCode": "FR",
+      "iso3CountryCode": "FRA",
+      "countryName": "Frankreich",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "221078": {
+      "lastModified": 1796393728,
+      "effective": 1796393700,
+      "title": "Honduras: Reise- und Sicherheitshinweise",
+      "countryCode": "HN",
+      "iso3CountryCode": "HND",
+      "countryName": "Honduras",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2508,7 +2508,6 @@
       "212168",
       "206208",
       "202260",
-      "209524",
       "211084",
       "211724",
       "224816",
@@ -2534,8 +2533,6 @@
       "201558",
       "201872",
       "205998",
-      "222614",
-      "201516",
       "213032",
       "209460",
       "212336",
@@ -2593,7 +2590,6 @@
       "220498",
       "220400",
       "203372",
-      "221078",
       "211938",
       "208984",
       "213428",
@@ -2601,7 +2597,11 @@
       "201918",
       "220466",
       "220382",
-      "212396"
+      "222614",
+      "212396",
+      "201516",
+      "209524",
+      "221078"
     ]
   }
 }
