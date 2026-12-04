@@ -997,18 +997,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "212396": {
-      "lastModified": 1794318463,
-      "effective": 1794319200,
-      "title": "Indonesien: Reise- und Sicherheitshinweise",
-      "countryCode": "ID",
-      "iso3CountryCode": "IDN",
-      "countryName": "Indonesien",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "216248": {
       "lastModified": 1792141060,
       "effective": 1792086600,
@@ -2401,6 +2389,18 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "212396": {
+      "lastModified": 1796362761,
+      "effective": 1796362800,
+      "title": "Indonesien: Reise- und Sicherheitshinweise",
+      "countryCode": "ID",
+      "iso3CountryCode": "IDN",
+      "countryName": "Indonesien",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2485,7 +2485,6 @@
       "211624",
       "206146",
       "200896",
-      "212396",
       "216248",
       "224526",
       "208190",
@@ -2601,7 +2600,8 @@
       "202298",
       "201918",
       "220466",
-      "220382"
+      "220382",
+      "212396"
     ]
   }
 }
