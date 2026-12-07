@@ -433,18 +433,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "210644": {
-      "lastModified": 1791881917,
-      "effective": 1789815300,
-      "title": "Slowenien: Reise- und Sicherheitshinweise",
-      "countryCode": "SI",
-      "iso3CountryCode": "SVN",
-      "countryName": "Slowenien",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "206360": {
       "lastModified": 1791881908,
       "effective": 1776781800,
@@ -1429,18 +1417,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "211534": {
-      "lastModified": 1795167633,
-      "effective": 1795167000,
-      "title": "Griechenland: Reise- und Sicherheitshinweise",
-      "countryCode": "GR",
-      "iso3CountryCode": "GRC",
-      "countryName": "Griechenland",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "211322": {
       "lastModified": 1795167691,
       "effective": 1794994200,
@@ -2281,18 +2257,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "202298": {
-      "lastModified": 1796305933,
-      "effective": 1796306400,
-      "title": "Saudi-Arabien: Reise- und Sicherheitshinweise",
-      "countryCode": "SA",
-      "iso3CountryCode": "SAU",
-      "countryName": "Saudi-Arabien",
-      "warning": true,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "201918": {
       "lastModified": 1796308646,
       "effective": 1796308200,
@@ -2324,6 +2288,30 @@
       "countryCode": "MV",
       "iso3CountryCode": "MDV",
       "countryName": "Malediven",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "209524": {
+      "lastModified": 1796393040,
+      "effective": 1796392800,
+      "title": "Frankreich: Reise- und Sicherheitshinweise",
+      "countryCode": "FR",
+      "iso3CountryCode": "FRA",
+      "countryName": "Frankreich",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "221078": {
+      "lastModified": 1796393728,
+      "effective": 1796393700,
+      "title": "Honduras: Reise- und Sicherheitshinweise",
+      "countryCode": "HN",
+      "iso3CountryCode": "HND",
+      "countryName": "Honduras",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2365,25 +2353,37 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "209524": {
-      "lastModified": 1796393040,
-      "effective": 1796392800,
-      "title": "Frankreich: Reise- und Sicherheitshinweise",
-      "countryCode": "FR",
-      "iso3CountryCode": "FRA",
-      "countryName": "Frankreich",
+    "210644": {
+      "lastModified": 1796657218,
+      "effective": 1796657400,
+      "title": "Slowenien: Reise- und Sicherheitshinweise",
+      "countryCode": "SI",
+      "iso3CountryCode": "SVN",
+      "countryName": "Slowenien",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "221078": {
-      "lastModified": 1796393728,
-      "effective": 1796393700,
-      "title": "Honduras: Reise- und Sicherheitshinweise",
-      "countryCode": "HN",
-      "iso3CountryCode": "HND",
-      "countryName": "Honduras",
+    "202298": {
+      "lastModified": 1796659806,
+      "effective": 1796660100,
+      "title": "Saudi-Arabien: Reise- und Sicherheitshinweise",
+      "countryCode": "SA",
+      "iso3CountryCode": "SAU",
+      "countryName": "Saudi-Arabien",
+      "warning": true,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "211534": {
+      "lastModified": 1796659378,
+      "effective": 1796660100,
+      "title": "Griechenland: Reise- und Sicherheitshinweise",
+      "countryCode": "GR",
+      "iso3CountryCode": "GRC",
+      "countryName": "Griechenland",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2438,7 +2438,6 @@
       "220268",
       "227042",
       "210072",
-      "210644",
       "206360",
       "227014",
       "226768",
@@ -2521,7 +2520,6 @@
       "220146",
       "226626",
       "206378",
-      "211534",
       "211322",
       "210456",
       "207612",
@@ -2592,15 +2590,17 @@
       "211938",
       "208984",
       "213428",
-      "202298",
       "201918",
       "220466",
       "220382",
+      "209524",
+      "221078",
       "222614",
       "212396",
       "201516",
-      "209524",
-      "221078",
+      "210644",
+      "202298",
+      "211534",
       "221882"
     ]
   }
