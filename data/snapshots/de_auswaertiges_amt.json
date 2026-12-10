@@ -841,18 +841,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "201048": {
-      "lastModified": 1791971298,
-      "effective": 1791969300,
-      "title": "Laos: Reise- und Sicherheitshinweise",
-      "countryCode": "LA",
-      "iso3CountryCode": "LAO",
-      "countryName": "Laos",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "226912": {
       "lastModified": 1791885891,
       "effective": 1788529500,
@@ -2401,6 +2389,18 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "201048": {
+      "lastModified": 1796896133,
+      "effective": 1796895900,
+      "title": "Laos: Reise- und Sicherheitshinweise",
+      "countryCode": "LA",
+      "iso3CountryCode": "LAO",
+      "countryName": "Laos",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2472,7 +2472,6 @@
       "210962",
       "212208",
       "206342",
-      "201048",
       "226912",
       "220958",
       "220678",
@@ -2601,7 +2600,8 @@
       "204048",
       "202298",
       "220382",
-      "224964"
+      "224964",
+      "201048"
     ]
   }
 }
