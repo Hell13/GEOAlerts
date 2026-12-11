@@ -4,8 +4,32 @@
     <title>travel.state.gov: Travel Advisories</title>
     <link>https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html</link>
     <description>As a first step in planning any trip abroad, check the Travel Advisories for your intended destination.</description>
-    <pubDate>Fri, 11 Dec 2026 04:12:01 GMT</pubDate>
-    <dc:date>2026-12-11T04:12:01Z</dc:date>
+    <pubDate>Fri, 11 Dec 2026 21:14:02 GMT</pubDate>
+    <dc:date>2026-12-11T21:14:02Z</dc:date>
+    <item>
+      <title>Barbados - Level 2: Exercise Increased Caution</title>
+      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html</link>
+      <pubDate>Fri, 11 Dec 2026</pubDate>
+      <description><![CDATA[Exercise increased caution<p>in <b>Barbados </b>due to risk of <b>crime</b>.</p>
+<h5>Crime</h5>
+<p>Violent crime can occur in Barbados. U.S. citizens in Barbados have been victims of armed robbery, serious assault, burglary, and rape.</p>
+<ul>
+<li>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</li>
+<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>
+<li>Police response times are not as fast as in the United States. Police reports may also be delayed or difficult to obtain.</li>
+<li>U.S. tourists should beware of overcharging and scams in tourist areas. You may encounter aggressive vendors. Most sites have tourist police available to help in uncomfortable situations.</li>
+</ul>
+<h5>Hurricanes</h5>
+<p>Barbados regularly experiences hurricanes. </p>
+<ul>
+<li>Review our information on <a href='https://travel.state.gov/en/international-travel/travel-advisories/barbados.html#weather'>Weather and Natural Disasters in Barbados</a>.</li>
+</ul>]]></description>
+      <category domain="Threat-Level">Level 2: Exercise Increased Caution</category>
+      <category domain="Country-Tag">BB</category>
+      <category domain="Keyword">advisory</category>
+      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html</guid>
+      <dc:identifier>BB,advisory</dc:identifier>
+    </item>
     <item>
       <title>Antigua and Barbuda - Level 1: Exercise Normal Precautions</title>
       <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html</link>
@@ -4358,23 +4382,6 @@ Foreign nationals, including&nbsp;Americans,&nbsp;have been trafficked into&nbsp
       <category domain="Keyword">advisory</category>
       <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html</guid>
       <dc:identifier>TD,advisory</dc:identifier>
-    </item>
-    <item>
-      <title>Barbados - Level 1: Exercise Normal Precautions</title>
-      <link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html</link>
-      <pubDate>Fri, 10 Apr 2026</pubDate>
-      <description><![CDATA[Exercise normal precaution<p>in <b>Barbados</b>.</p>
-<p>Barbados is generally a safe destination for travelers.</p>
-<ul>
-<li>Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.</li>
-<li>Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.</li>
-</ul>
-<p>Review our <a href='/en/international-travel/travel-advisories/barbados.html#requirements'>travel guidance</a> for Barbados to learn how to prepare for a safe trip.</p>]]></description>
-      <category domain="Threat-Level">Level 1: Exercise Normal Precautions</category>
-      <category domain="Country-Tag">BB</category>
-      <category domain="Keyword">advisory</category>
-      <guid>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html</guid>
-      <dc:identifier>BB,advisory</dc:identifier>
     </item>
     <item>
       <title>Luxembourg - Level 1: Exercise Normal Precautions</title>
