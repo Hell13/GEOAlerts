@@ -481,18 +481,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "206756": {
-      "lastModified": 1791886228,
-      "effective": 1786368600,
-      "title": "Tadschikistan: Reise- und Sicherheitshinweise",
-      "countryCode": "TJ",
-      "iso3CountryCode": "TJK",
-      "countryName": "Tadschikistan",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "220450": {
       "lastModified": 1791886155,
       "effective": 1791460800,
@@ -1465,18 +1453,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "221782": {
-      "lastModified": 1791885260,
-      "effective": 1776416400,
-      "title": "Mosambik: Reise- und Sicherheitshinweise",
-      "countryCode": "MZ",
-      "iso3CountryCode": "MOZ",
-      "countryName": "Mosambik",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "201558": {
       "lastModified": 1793007307,
       "effective": 1793007000,
@@ -2065,18 +2041,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "201230": {
-      "lastModified": 1796132585,
-      "effective": 1796131800,
-      "title": "Chile: Reise- und Sicherheitshinweise",
-      "countryCode": "CL",
-      "iso3CountryCode": "CHL",
-      "countryName": "Chile",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "200382": {
       "lastModified": 1796132748,
       "effective": 1796132700,
@@ -2365,18 +2329,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "220382": {
-      "lastModified": 1796830953,
-      "effective": 1796831100,
-      "title": "Malediven: Reise- und Sicherheitshinweise",
-      "countryCode": "MV",
-      "iso3CountryCode": "MDV",
-      "countryName": "Malediven",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "224964": {
       "lastModified": 1796834263,
       "effective": 1796834700,
@@ -2398,6 +2350,54 @@
       "countryName": "Laos",
       "warning": false,
       "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "201230": {
+      "lastModified": 1796911885,
+      "effective": 1796911200,
+      "title": "Chile: Reise- und Sicherheitshinweise",
+      "countryCode": "CL",
+      "iso3CountryCode": "CHL",
+      "countryName": "Chile",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "206756": {
+      "lastModified": 1796912195,
+      "effective": 1796912100,
+      "title": "Tadschikistan: Reise- und Sicherheitshinweise",
+      "countryCode": "TJ",
+      "iso3CountryCode": "TJK",
+      "countryName": "Tadschikistan",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "220382": {
+      "lastModified": 1796914522,
+      "effective": 1796913900,
+      "title": "Malediven: Reise- und Sicherheitshinweise",
+      "countryCode": "MV",
+      "iso3CountryCode": "MDV",
+      "countryName": "Malediven",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "221782": {
+      "lastModified": 1796917770,
+      "effective": 1796917500,
+      "title": "Mosambik: Reise- und Sicherheitshinweise",
+      "countryCode": "MZ",
+      "iso3CountryCode": "MOZ",
+      "countryName": "Mosambik",
+      "warning": false,
+      "partialWarning": true,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -2442,7 +2442,6 @@
       "226768",
       "220300",
       "244250",
-      "206756",
       "220450",
       "226750",
       "221388",
@@ -2524,7 +2523,6 @@
       "213850",
       "212622",
       "220008",
-      "221782",
       "201558",
       "201872",
       "205998",
@@ -2574,7 +2572,6 @@
       "202332",
       "223232",
       "213624",
-      "201230",
       "200382",
       "200754",
       "200466",
@@ -2599,9 +2596,12 @@
       "221882",
       "204048",
       "202298",
-      "220382",
       "224964",
-      "201048"
+      "201048",
+      "201230",
+      "206756",
+      "220382",
+      "221782"
     ]
   }
 }
