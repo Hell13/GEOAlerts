@@ -853,18 +853,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "200896": {
-      "lastModified": 1791886240,
-      "effective": 1791206100,
-      "title": "Taiwan*: Reise- und Sicherheitshinweise",
-      "countryCode": "TW",
-      "iso3CountryCode": "TWN",
-      "countryName": "Taiwan*",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "216248": {
       "lastModified": 1792141060,
       "effective": 1792086600,
@@ -1161,18 +1149,6 @@
       "iso3CountryCode": "IRQ",
       "countryName": "Irak",
       "warning": true,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "204130": {
-      "lastModified": 1795789655,
-      "effective": 1795788900,
-      "title": "Kuwait: Reise- und Sicherheitshinweise",
-      "countryCode": "KW",
-      "iso3CountryCode": "KWT",
-      "countryName": "Kuwait",
-      "warning": false,
       "partialWarning": false,
       "situationWarning": false,
       "situationPartWarning": false
@@ -1633,18 +1609,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "204974": {
-      "lastModified": 1791885533,
-      "effective": 1790675100,
-      "title": "Pakistan: Reise- und Sicherheitshinweise",
-      "countryCode": "PK",
-      "iso3CountryCode": "PAK",
-      "countryName": "Pakistan",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "212492": {
       "lastModified": 1791885696,
       "effective": 1790602200,
@@ -2029,18 +1993,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "203814": {
-      "lastModified": 1796999566,
-      "effective": 1796999400,
-      "title": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
-      "countryCode": "IL",
-      "iso3CountryCode": "ISR",
-      "countryName": "Israel",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "200674": {
       "lastModified": 1796998742,
       "effective": 1796997600,
@@ -2317,18 +2269,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "203674": {
-      "lastModified": 1797259649,
-      "effective": 1796999400,
-      "title": "Palästinensische Gebiete: Reise- und Sicherheitshinweise",
-      "countryCode": "PS",
-      "iso3CountryCode": "PSE",
-      "countryName": "Palästinensische Gebiete*",
-      "warning": true,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "223400": {
       "lastModified": 1797259832,
       "effective": 1797259500,
@@ -2336,6 +2276,42 @@
       "countryCode": "IS",
       "iso3CountryCode": "ISL",
       "countryName": "Island",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "203500": {
+      "lastModified": 1797264697,
+      "effective": 1797264000,
+      "title": "Sierra Leone: Reise- und Sicherheitshinweise",
+      "countryCode": "SL",
+      "iso3CountryCode": "SLE",
+      "countryName": "Sierra Leone",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "222378": {
+      "lastModified": 1797264935,
+      "effective": 1797264900,
+      "title": "Liberia: Reise- und Sicherheitshinweise",
+      "countryCode": "LR",
+      "iso3CountryCode": "LBR",
+      "countryName": "Liberia",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "204130": {
+      "lastModified": 1797325515,
+      "effective": 1797325200,
+      "title": "Kuwait: Reise- und Sicherheitshinweise",
+      "countryCode": "KW",
+      "iso3CountryCode": "KWT",
+      "countryName": "Kuwait",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2377,27 +2353,51 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "203500": {
-      "lastModified": 1797264697,
-      "effective": 1797264000,
-      "title": "Sierra Leone: Reise- und Sicherheitshinweise",
-      "countryCode": "SL",
-      "iso3CountryCode": "SLE",
-      "countryName": "Sierra Leone",
+    "203674": {
+      "lastModified": 1797336890,
+      "effective": 1797336000,
+      "title": "Palästinensische Gebiete: Reise- und Sicherheitshinweise",
+      "countryCode": "PS",
+      "iso3CountryCode": "PSE",
+      "countryName": "Palästinensische Gebiete*",
+      "warning": true,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "203814": {
+      "lastModified": 1797336923,
+      "effective": 1797336000,
+      "title": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
+      "countryCode": "IL",
+      "iso3CountryCode": "ISR",
+      "countryName": "Israel",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "222378": {
-      "lastModified": 1797264935,
-      "effective": 1797264900,
-      "title": "Liberia: Reise- und Sicherheitshinweise",
-      "countryCode": "LR",
-      "iso3CountryCode": "LBR",
-      "countryName": "Liberia",
+    "200896": {
+      "lastModified": 1797340420,
+      "effective": 1797340500,
+      "title": "Taiwan*: Reise- und Sicherheitshinweise",
+      "countryCode": "TW",
+      "iso3CountryCode": "TWN",
+      "countryName": "Taiwan*",
       "warning": false,
       "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "204974": {
+      "lastModified": 1797343130,
+      "effective": 1797342300,
+      "title": "Pakistan: Reise- und Sicherheitshinweise",
+      "countryCode": "PK",
+      "iso3CountryCode": "PAK",
+      "countryName": "Pakistan",
+      "warning": false,
+      "partialWarning": true,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -2473,7 +2473,6 @@
       "208824",
       "211624",
       "206146",
-      "200896",
       "216248",
       "224526",
       "208190",
@@ -2499,7 +2498,6 @@
       "201382",
       "211834",
       "202738",
-      "204130",
       "204112",
       "202332",
       "213624",
@@ -2538,7 +2536,6 @@
       "225774",
       "201888",
       "205788",
-      "204974",
       "212492",
       "213790",
       "226176",
@@ -2571,7 +2568,6 @@
       "207960",
       "212208",
       "203202",
-      "203814",
       "200674",
       "220382",
       "201962",
@@ -2595,13 +2591,17 @@
       "224816",
       "200466",
       "223232",
-      "203674",
       "223400",
+      "203500",
+      "222378",
+      "204130",
       "212396",
       "203372",
       "208752",
-      "203500",
-      "222378"
+      "203674",
+      "203814",
+      "200896",
+      "204974"
     ]
   }
 }
