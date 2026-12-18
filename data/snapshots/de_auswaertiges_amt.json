@@ -709,18 +709,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "210962": {
-      "lastModified": 1791881733,
-      "effective": 1787842800,
-      "title": "Österreich: Reise- und Sicherheitshinweise",
-      "countryCode": "AT",
-      "iso3CountryCode": "AUT",
-      "countryName": "Österreich",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "206342": {
       "lastModified": 1793879985,
       "effective": 1793880000,
@@ -2221,18 +2209,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "200466": {
-      "lastModified": 1797254623,
-      "effective": 1797255000,
-      "title": "China: Reise- und Sicherheitshinweise",
-      "countryCode": "CN",
-      "iso3CountryCode": "CHN",
-      "countryName": "China",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "223232": {
       "lastModified": 1797255349,
       "effective": 1797255000,
@@ -2288,18 +2264,6 @@
       "countryCode": "KW",
       "iso3CountryCode": "KWT",
       "countryName": "Kuwait",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "212396": {
-      "lastModified": 1797265002,
-      "effective": 1797264900,
-      "title": "Indonesien: Reise- und Sicherheitshinweise",
-      "countryCode": "ID",
-      "iso3CountryCode": "IDN",
-      "countryName": "Indonesien",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2401,6 +2365,42 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "210962": {
+      "lastModified": 1797586607,
+      "effective": 1797586200,
+      "title": "Österreich: Reise- und Sicherheitshinweise",
+      "countryCode": "AT",
+      "iso3CountryCode": "AUT",
+      "countryName": "Österreich",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "200466": {
+      "lastModified": 1797586406,
+      "effective": 1797586200,
+      "title": "China: Reise- und Sicherheitshinweise",
+      "countryCode": "CN",
+      "iso3CountryCode": "CHN",
+      "countryName": "China",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "212396": {
+      "lastModified": 1797589536,
+      "effective": 1797588900,
+      "title": "Indonesien: Reise- und Sicherheitshinweise",
+      "countryCode": "ID",
+      "iso3CountryCode": "IDN",
+      "countryName": "Indonesien",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2461,7 +2461,6 @@
       "203266",
       "207502",
       "208314",
-      "210962",
       "206342",
       "226912",
       "220958",
@@ -2587,13 +2586,11 @@
       "211084",
       "211724",
       "224816",
-      "200466",
       "223232",
       "223400",
       "203500",
       "222378",
       "204130",
-      "212396",
       "203372",
       "208752",
       "203674",
@@ -2601,7 +2598,10 @@
       "200896",
       "204974",
       "209524",
-      "224898"
+      "224898",
+      "210962",
+      "200466",
+      "212396"
     ]
   }
 }
