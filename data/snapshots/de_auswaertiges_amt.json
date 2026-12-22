@@ -1147,7 +1147,7 @@
       "title": "Vereinigte Arabische Emirate: Reise- und Sicherheitshinweise",
       "countryCode": "AE",
       "iso3CountryCode": "ARE",
-      "countryName": "Vereinigte Arabische Emirate",
+      "countryName": "Vereinigte Arabische Emirate: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1196,18 +1196,6 @@
       "countryCode": "NI",
       "iso3CountryCode": "NIC",
       "countryName": "Nicaragua",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "212254": {
-      "lastModified": 1796290375,
-      "effective": 1795532400,
-      "title": "Sri Lanka: Reise- und Sicherheitshinweise",
-      "countryCode": "LK",
-      "iso3CountryCode": "LKA",
-      "countryName": "Sri Lanka",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1459,7 +1447,7 @@
       "title": "Japan: Reise- und Sicherheitshinweise",
       "countryCode": "JP",
       "iso3CountryCode": "JPN",
-      "countryName": "Japan",
+      "countryName": "Japan: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": true,
       "situationWarning": false,
@@ -1795,20 +1783,8 @@
       "title": "Saudi-Arabien: Reise- und Sicherheitshinweise",
       "countryCode": "SA",
       "iso3CountryCode": "SAU",
-      "countryName": "Saudi-Arabien",
+      "countryName": "Saudi-Arabien: Reise- und Sicherheitshinweise",
       "warning": true,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "224964": {
-      "lastModified": 1796834263,
-      "effective": 1796834700,
-      "title": "Paraguay: Reise- und Sicherheitshinweise",
-      "countryCode": "PY",
-      "iso3CountryCode": "PRY",
-      "countryName": "Paraguay",
-      "warning": false,
       "partialWarning": false,
       "situationWarning": false,
       "situationPartWarning": false
@@ -2401,6 +2377,30 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "212254": {
+      "lastModified": 1797952045,
+      "effective": 1797952500,
+      "title": "Sri Lanka: Reise- und Sicherheitshinweise",
+      "countryCode": "LK",
+      "iso3CountryCode": "LKA",
+      "countryName": "Sri Lanka",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "224964": {
+      "lastModified": 1797952326,
+      "effective": 1797952500,
+      "title": "Paraguay: Reise- und Sicherheitshinweise",
+      "countryCode": "PY",
+      "iso3CountryCode": "PRY",
+      "countryName": "Paraguay",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2502,7 +2502,6 @@
       "200382",
       "200754",
       "223316",
-      "212254",
       "210258",
       "220498",
       "220400",
@@ -2552,7 +2551,6 @@
       "221882",
       "204048",
       "202298",
-      "224964",
       "201048",
       "201230",
       "206756",
@@ -2601,7 +2599,9 @@
       "200466",
       "212396",
       "211938",
-      "224982"
+      "224982",
+      "212254",
+      "224964"
     ]
   }
 }
