@@ -811,7 +811,7 @@
       "title": "Dominikanische Republik: Reise- und Sicherheitshinweise",
       "countryCode": "DO",
       "iso3CountryCode": "DOM",
-      "countryName": "Dominikanische Republik",
+      "countryName": "Dominikanische Republik: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -931,7 +931,7 @@
       "title": "Malaysia: Reise- und Sicherheitshinweise",
       "countryCode": "MY",
       "iso3CountryCode": "MYS",
-      "countryName": "Malaysia",
+      "countryName": "Malaysia: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2179,7 +2179,7 @@
       "title": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
       "countryCode": "IL",
       "iso3CountryCode": "ISR",
-      "countryName": "Israel",
+      "countryName": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2293,6 +2293,18 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "205788": {
+      "lastModified": 1797952964,
+      "effective": 1797953400,
+      "title": "Nigeria: Reise- und Sicherheitshinweise",
+      "countryCode": "NG",
+      "iso3CountryCode": "NGA",
+      "countryName": "Nigeria",
+      "warning": false,
+      "partialWarning": true,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "221882": {
       "lastModified": 1797955495,
       "effective": 1797956100,
@@ -2386,18 +2398,6 @@
       "countryName": "Gambia",
       "warning": false,
       "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "205788": {
-      "lastModified": 1797952964,
-      "effective": 1797953400,
-      "title": "Nigeria: Reise- und Sicherheitshinweise",
-      "countryCode": "NG",
-      "iso3CountryCode": "NGA",
-      "countryName": "Nigeria",
-      "warning": false,
-      "partialWarning": true,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -2593,6 +2593,7 @@
       "212396",
       "211938",
       "224982",
+      "205788",
       "221882",
       "206738",
       "220382",
@@ -2600,8 +2601,7 @@
       "219522",
       "212254",
       "219044",
-      "213624",
-      "205788"
+      "213624"
     ]
   }
 }
