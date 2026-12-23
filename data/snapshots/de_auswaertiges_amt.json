@@ -1543,7 +1543,7 @@
       "title": "Oman: Reise- und Sicherheitshinweise",
       "countryCode": "OM",
       "iso3CountryCode": "OMN",
-      "countryName": "Oman",
+      "countryName": "Oman: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1783,7 +1783,7 @@
       "title": "Kenia: Reise- und Sicherheitshinweise",
       "countryCode": "KE",
       "iso3CountryCode": "KEN",
-      "countryName": "Kenia",
+      "countryName": "Kenia: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": true,
       "situationWarning": false,
@@ -1795,7 +1795,7 @@
       "title": "Madagaskar: Reise- und Sicherheitshinweise",
       "countryCode": "MG",
       "iso3CountryCode": "MDG",
-      "countryName": "Madagaskar",
+      "countryName": "Madagaskar: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2281,6 +2281,30 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "206292": {
+      "lastModified": 1798037634,
+      "effective": 1798038000,
+      "title": "Bangladesch: Reise- und Sicherheitshinweise",
+      "countryCode": "BD",
+      "iso3CountryCode": "BGD",
+      "countryName": "Bangladesch",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "210456": {
+      "lastModified": 1798037894,
+      "effective": 1798038000,
+      "title": "Tschechische Republik: Reise- und Sicherheitshinweise",
+      "countryCode": "CZ",
+      "iso3CountryCode": "CZE",
+      "countryName": "Tschechische Republik",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "221882": {
       "lastModified": 1797955495,
       "effective": 1797956100,
@@ -2372,30 +2396,6 @@
       "countryCode": "GM",
       "iso3CountryCode": "GMB",
       "countryName": "Gambia",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "206292": {
-      "lastModified": 1798037634,
-      "effective": 1798038000,
-      "title": "Bangladesch: Reise- und Sicherheitshinweise",
-      "countryCode": "BD",
-      "iso3CountryCode": "BGD",
-      "countryName": "Bangladesch",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "210456": {
-      "lastModified": 1798037894,
-      "effective": 1798038000,
-      "title": "Tschechische Republik: Reise- und Sicherheitshinweise",
-      "countryCode": "CZ",
-      "iso3CountryCode": "CZE",
-      "countryName": "Tschechische Republik",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2592,6 +2592,8 @@
       "211938",
       "224982",
       "205788",
+      "206292",
+      "210456",
       "221882",
       "206738",
       "220382",
@@ -2599,9 +2601,7 @@
       "219522",
       "212254",
       "219044",
-      "213624",
-      "206292",
-      "210456"
+      "213624"
     ]
   }
 }
