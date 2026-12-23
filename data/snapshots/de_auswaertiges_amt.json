@@ -811,7 +811,7 @@
       "title": "Dominikanische Republik: Reise- und Sicherheitshinweise",
       "countryCode": "DO",
       "iso3CountryCode": "DOM",
-      "countryName": "Dominikanische Republik: Reise- und Sicherheitshinweise",
+      "countryName": "Dominikanische Republik",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -931,7 +931,7 @@
       "title": "Malaysia: Reise- und Sicherheitshinweise",
       "countryCode": "MY",
       "iso3CountryCode": "MYS",
-      "countryName": "Malaysia: Reise- und Sicherheitshinweise",
+      "countryName": "Malaysia",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1321,18 +1321,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "210456": {
-      "lastModified": 1795167744,
-      "effective": 1795167000,
-      "title": "Tschechische Republik: Reise- und Sicherheitshinweise",
-      "countryCode": "CZ",
-      "iso3CountryCode": "CZE",
-      "countryName": "Tschechische Republik",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "207612": {
       "lastModified": 1795167865,
       "effective": 1795167000,
@@ -1604,18 +1592,6 @@
       "countryCode": "PL",
       "iso3CountryCode": "POL",
       "countryName": "Polen",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "206292": {
-      "lastModified": 1794999753,
-      "effective": 1794999600,
-      "title": "Bangladesch: Reise- und Sicherheitshinweise",
-      "countryCode": "BD",
-      "iso3CountryCode": "BGD",
-      "countryName": "Bangladesch",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2179,7 +2155,7 @@
       "title": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
       "countryCode": "IL",
       "iso3CountryCode": "ISR",
-      "countryName": "Israel: Reise- und Sicherheitshinweise (Palästinensische Gebiete - Gazastreifen)",
+      "countryName": "Israel",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2401,6 +2377,30 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "206292": {
+      "lastModified": 1798037634,
+      "effective": 1798038000,
+      "title": "Bangladesch: Reise- und Sicherheitshinweise",
+      "countryCode": "BD",
+      "iso3CountryCode": "BGD",
+      "countryName": "Bangladesch",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "210456": {
+      "lastModified": 1798037894,
+      "effective": 1798038000,
+      "title": "Tschechische Republik: Reise- und Sicherheitshinweise",
+      "countryCode": "CZ",
+      "iso3CountryCode": "CZE",
+      "countryName": "Tschechische Republik",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "contentList": [
       "226268",
       "210708",
@@ -2512,7 +2512,6 @@
       "226626",
       "206378",
       "211322",
-      "210456",
       "207612",
       "213850",
       "212622",
@@ -2536,7 +2535,6 @@
       "208400",
       "213920",
       "199124",
-      "206292",
       "208118",
       "201946",
       "221078",
@@ -2601,7 +2599,9 @@
       "219522",
       "212254",
       "219044",
-      "213624"
+      "213624",
+      "206292",
+      "210456"
     ]
   }
 }
