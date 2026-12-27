@@ -1027,7 +1027,7 @@
       "title": "Kanada: Reise- und Sicherheitshinweise",
       "countryCode": "CA",
       "iso3CountryCode": "CAN",
-      "countryName": "Kanada: Reise- und Sicherheitshinweise",
+      "countryName": "Kanada",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2269,18 +2269,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "206292": {
-      "lastModified": 1798107966,
-      "effective": 1798108200,
-      "title": "Bangladesch: Reise- und Sicherheitshinweise",
-      "countryCode": "BD",
-      "iso3CountryCode": "BGD",
-      "countryName": "Bangladesch",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "221882": {
       "lastModified": 1797955495,
       "effective": 1797956100,
@@ -2396,6 +2384,18 @@
       "countryCode": "CZ",
       "iso3CountryCode": "CZE",
       "countryName": "Tschechische Republik",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "206292": {
+      "lastModified": 1798388859,
+      "effective": 1798389000,
+      "title": "Bangladesch: Reise- und Sicherheitshinweise",
+      "countryCode": "BD",
+      "iso3CountryCode": "BGD",
+      "countryName": "Bangladesch",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2591,7 +2591,6 @@
       "212396",
       "211938",
       "224982",
-      "206292",
       "221882",
       "206738",
       "220382",
@@ -2601,7 +2600,8 @@
       "219044",
       "213624",
       "205788",
-      "210456"
+      "210456",
+      "206292"
     ]
   }
 }
