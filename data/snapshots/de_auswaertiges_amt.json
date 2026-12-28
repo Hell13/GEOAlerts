@@ -703,7 +703,7 @@
       "title": "Kasachstan: Reise- und Sicherheitshinweise",
       "countryCode": "KZ",
       "iso3CountryCode": "KAZ",
-      "countryName": "Kasachstan",
+      "countryName": "Kasachstan: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -925,18 +925,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "223616": {
-      "lastModified": 1795683520,
-      "effective": 1795683600,
-      "title": "Malaysia: Reise- und Sicherheitshinweise",
-      "countryCode": "MY",
-      "iso3CountryCode": "MYS",
-      "countryName": "Malaysia",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "208662": {
       "lastModified": 1795691167,
       "effective": 1795690800,
@@ -967,7 +955,7 @@
       "title": "Republik Korea (Südkorea): Reise- und Sicherheitshinweise",
       "countryCode": "KR",
       "iso3CountryCode": "KOR",
-      "countryName": "Republik Korea (Südkorea)",
+      "countryName": "Republik Korea (Südkorea): Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1615,7 +1603,7 @@
       "title": "Ukraine: Reise- und Sicherheitshinweise",
       "countryCode": "UA",
       "iso3CountryCode": "UKR",
-      "countryName": "Ukraine",
+      "countryName": "Ukraine: Reise- und Sicherheitshinweise",
       "warning": true,
       "partialWarning": false,
       "situationWarning": false,
@@ -1796,18 +1784,6 @@
       "countryCode": "MG",
       "iso3CountryCode": "MDG",
       "countryName": "Madagaskar",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "212208": {
-      "lastModified": 1796995061,
-      "effective": 1796997600,
-      "title": "Kuba: Reise- und Sicherheitshinweise",
-      "countryCode": "CU",
-      "iso3CountryCode": "CUB",
-      "countryName": "Kuba",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2390,12 +2366,36 @@
       "situationPartWarning": false
     },
     "206292": {
-      "lastModified": 1798388859,
-      "effective": 1798389000,
+      "lastModified": 1798471842,
+      "effective": 1798471800,
       "title": "Bangladesch: Reise- und Sicherheitshinweise",
       "countryCode": "BD",
       "iso3CountryCode": "BGD",
       "countryName": "Bangladesch",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "212208": {
+      "lastModified": 1798465791,
+      "effective": 1798466400,
+      "title": "Kuba: Reise- und Sicherheitshinweise",
+      "countryCode": "CU",
+      "iso3CountryCode": "CUB",
+      "countryName": "Kuba",
+      "warning": true,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "223616": {
+      "lastModified": 1798469276,
+      "effective": 1798470000,
+      "title": "Malaysia: Reise- und Sicherheitshinweise",
+      "countryCode": "MY",
+      "iso3CountryCode": "MYS",
+      "countryName": "Malaysia",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2479,7 +2479,6 @@
       "225412",
       "220284",
       "201092",
-      "223616",
       "208662",
       "226240",
       "216132",
@@ -2552,7 +2551,6 @@
       "209504",
       "208058",
       "207960",
-      "212208",
       "203202",
       "200674",
       "201962",
@@ -2601,7 +2599,9 @@
       "213624",
       "205788",
       "210456",
-      "206292"
+      "206292",
+      "212208",
+      "223616"
     ]
   }
 }
