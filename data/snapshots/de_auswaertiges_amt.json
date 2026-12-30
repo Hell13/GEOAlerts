@@ -1063,7 +1063,7 @@
       "title": "Sambia: Reise- und Sicherheitshinweise",
       "countryCode": "ZM",
       "iso3CountryCode": "ZMB",
-      "countryName": "Sambia: Reise- und Sicherheitshinweise",
+      "countryName": "Sambia",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1147,7 +1147,7 @@
       "title": "Estland: Reise- und Sicherheitshinweise",
       "countryCode": "EE",
       "iso3CountryCode": "EST",
-      "countryName": "Estland: Reise- und Sicherheitshinweise",
+      "countryName": "Estland",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -1210,18 +1210,6 @@
       "countryName": "Benin",
       "warning": false,
       "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "213428": {
-      "lastModified": 1796298179,
-      "effective": 1796295600,
-      "title": "Bolivien: Reise- und Sicherheitshinweise",
-      "countryCode": "BO",
-      "iso3CountryCode": "BOL",
-      "countryName": "Bolivien",
-      "warning": false,
-      "partialWarning": false,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -1333,25 +1321,13 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "212622": {
-      "lastModified": 1794214888,
-      "effective": 1794213900,
-      "title": "Ägypten: Reise- und Sicherheitshinweise",
-      "countryCode": "EG",
-      "iso3CountryCode": "EGY",
-      "countryName": "Ägypten",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "220008": {
       "lastModified": 1791884508,
       "effective": 1787062500,
       "title": "Kambodscha: Reise- und Sicherheitshinweise",
       "countryCode": "KH",
       "iso3CountryCode": "KHM",
-      "countryName": "Kambodscha",
+      "countryName": "Kambodscha: Reise- und Sicherheitshinweise",
       "warning": false,
       "partialWarning": true,
       "situationWarning": false,
@@ -1669,18 +1645,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "204048": {
-      "lastModified": 1796832047,
-      "effective": 1796832000,
-      "title": "Libanon: Reise- und Sicherheitshinweise",
-      "countryCode": "LB",
-      "iso3CountryCode": "LBN",
-      "countryName": "Libanon",
-      "warning": false,
-      "partialWarning": true,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "202298": {
       "lastModified": 1796831349,
       "effective": 1796832000,
@@ -1726,18 +1690,6 @@
       "countryName": "Tadschikistan",
       "warning": false,
       "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
-    "221782": {
-      "lastModified": 1796917770,
-      "effective": 1796917500,
-      "title": "Mosambik: Reise- und Sicherheitshinweise",
-      "countryCode": "MZ",
-      "iso3CountryCode": "MOZ",
-      "countryName": "Mosambik",
-      "warning": false,
-      "partialWarning": true,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -1867,7 +1819,7 @@
       "title": "Jordanien: Reise- und Sicherheitshinweise",
       "countryCode": "JO",
       "iso3CountryCode": "JOR",
-      "countryName": "Jordanien: Reise- und Sicherheitshinweise",
+      "countryName": "Jordanien",
       "warning": false,
       "partialWarning": false,
       "situationWarning": false,
@@ -2209,18 +2161,6 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
-    "211938": {
-      "lastModified": 1797600227,
-      "effective": 1797600600,
-      "title": "Peru: Reise- und Sicherheitshinweise",
-      "countryCode": "PE",
-      "iso3CountryCode": "PER",
-      "countryName": "Peru",
-      "warning": false,
-      "partialWarning": false,
-      "situationWarning": false,
-      "situationPartWarning": false
-    },
     "224982": {
       "lastModified": 1797600333,
       "effective": 1797599700,
@@ -2389,6 +2329,18 @@
       "situationWarning": false,
       "situationPartWarning": false
     },
+    "212622": {
+      "lastModified": 1798647267,
+      "effective": 1798647300,
+      "title": "Ägypten: Reise- und Sicherheitshinweise",
+      "countryCode": "EG",
+      "iso3CountryCode": "EGY",
+      "countryName": "Ägypten",
+      "warning": false,
+      "partialWarning": true,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
     "211084": {
       "lastModified": 1798556281,
       "effective": 1798556400,
@@ -2398,6 +2350,54 @@
       "countryName": "Niederlande",
       "warning": false,
       "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "211938": {
+      "lastModified": 1798645578,
+      "effective": 1798645500,
+      "title": "Peru: Reise- und Sicherheitshinweise",
+      "countryCode": "PE",
+      "iso3CountryCode": "PER",
+      "countryName": "Peru",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "204048": {
+      "lastModified": 1798646029,
+      "effective": 1798646400,
+      "title": "Libanon: Reise- und Sicherheitshinweise",
+      "countryCode": "LB",
+      "iso3CountryCode": "LBN",
+      "countryName": "Libanon",
+      "warning": false,
+      "partialWarning": true,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "213428": {
+      "lastModified": 1798646400,
+      "effective": 1798646400,
+      "title": "Bolivien: Reise- und Sicherheitshinweise",
+      "countryCode": "BO",
+      "iso3CountryCode": "BOL",
+      "countryName": "Bolivien",
+      "warning": false,
+      "partialWarning": false,
+      "situationWarning": false,
+      "situationPartWarning": false
+    },
+    "221782": {
+      "lastModified": 1798645822,
+      "effective": 1798646400,
+      "title": "Mosambik: Reise- und Sicherheitshinweise",
+      "countryCode": "MZ",
+      "iso3CountryCode": "MOZ",
+      "countryName": "Mosambik",
+      "warning": false,
+      "partialWarning": true,
       "situationWarning": false,
       "situationPartWarning": false
     },
@@ -2503,7 +2503,6 @@
       "220498",
       "220400",
       "208984",
-      "213428",
       "201918",
       "220466",
       "217274",
@@ -2513,7 +2512,6 @@
       "211322",
       "207612",
       "213850",
-      "212622",
       "220008",
       "201558",
       "201872",
@@ -2541,12 +2539,10 @@
       "201516",
       "210644",
       "211534",
-      "204048",
       "202298",
       "201048",
       "201230",
       "206756",
-      "221782",
       "226384",
       "209504",
       "208058",
@@ -2586,7 +2582,6 @@
       "210962",
       "200466",
       "212396",
-      "211938",
       "224982",
       "221882",
       "206738",
@@ -2601,7 +2596,12 @@
       "206292",
       "212208",
       "223616",
-      "211084"
+      "212622",
+      "211084",
+      "211938",
+      "204048",
+      "213428",
+      "221782"
     ]
   }
 }
